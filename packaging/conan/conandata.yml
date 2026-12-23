@@ -1,0 +1,6 @@
+# Template only. Replace sha256 after the public v0.1.0 tag exists.
+# The all-zero value is a pending-hash placeholder, not a valid hash.
+sources:
+  "0.1.0":
+    url: "https://github.com/aidansowa/deskline-cpp/archive/refs/tags/v0.1.0.tar.gz"
+    sha256: "0000000000000000000000000000000000000000000000000000000000000000"
