@@ -1,0 +1,12 @@
+{
+  "name": "deskline",
+  "version": "0.1.0",
+  "description": "C++ SDK for the Deskline unified API across business tool connectors, with Vault sessions, dispatch, records, reports, webhooks, and a change feed.",
+  "homepage": "https://deskline.dev",
+  "license": "MIT",
+  "dependencies": [
+    "curl",
+    "nlohmann-json",
+    "openssl"
+  ]
+}
